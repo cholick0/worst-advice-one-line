@@ -1,11 +1,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
-// One line, at most 140 characters: the worst advice actually followed,
-// with the damage it caused. Draft 2: "trust the process" barbers are a
-// crowded angle; the parking-spot escalation is fresher and lands the
-// advice, the obedience, and the humiliation in a single beat.
+// Worst advice actually followed, one line (gate: 1-140 chars).
+// "then" gives the humiliation its own beat before the punchline.
 const ENTRY =
-  "'Be the bigger person,' Mom said, so I apologized to the man who stole my parking spot and helped him parallel-park into it.";
+  "'Be the bigger person,' Mom said, so I apologized to the man who stole my parking spot, then helped him parallel-park into it.";
 
 const chars = [...ENTRY].length;
 if (chars < 1 || chars > 140 || !ENTRY.trim() || /[\r\n]/.test(ENTRY)) {
